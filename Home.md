@@ -1,6 +1,6 @@
 Welcome to the PracticeProblemsOnArrays-Strings wiki!
 
-##1st question algorithm (GeeksForGeeks)
+## 1st question algorithm (GeeksForGeeks)
 
 1) Let input string be 'str[]' and length of string be 'n'
 2) l = 0, r = n-1
