@@ -9,4 +9,6 @@ Welcome to the PracticeProblemsOnArrays-Strings wiki!
     * Else If str[r] is not an alphabetic character, do r--
     * Else swap str[l] and str[r]
 
+## 2nd Question Algorithm
+Go through all windows of every size, find maximum of all windows. Note: Time complexity: O(n^3)
 
